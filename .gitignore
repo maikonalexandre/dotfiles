@@ -1,0 +1,13 @@
+dconf
+go
+gtk-3.0
+gtk-4.0
+htop
+nautilus
+pulse
+user-dirs.dirs
+user-dirs.locale
+
+kitty/.kitty.conf.swp
+
+BraveSoftware

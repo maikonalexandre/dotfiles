@@ -1,0 +1,7 @@
+# Run `ghostty +show-config --default --docs` to view a list of
+
+font-family=JetBrainsMono Nerd Font Mono
+theme = Catppuccin Mocha
+#window-decoration = none
+#window-show-tab-bar = never
+gtk-custom-css = "~/.config/ghostty/custom.css"

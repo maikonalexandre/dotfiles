@@ -1,0 +1,99 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "project_panel": {
+    "file_icons": true
+  },
+  "use_system_window_tabs": false,
+  "bottom_dock_layout": "contained",
+  "tabs": {
+    "show_close_button": "hover",
+    "file_icons": true,
+    "git_status": true
+  },
+
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "ui_font_family": "JetBrainsMono Nerd Font Mono",
+
+  "title_bar": {
+    // "show_branch_icon": false,
+    // "show_branch_name": false,
+    // "show_menus": false,
+    // "show_onboarding_banner": false,
+    // "show_project_items": false,
+    "show_user_picture": false,
+    "show_project_items": true,
+    "show_branch_name": false,
+    "show_branch_icon": false,
+    "show_sign_in": false
+  },
+  // "status_bar": {
+  //   // "active_language_button": false
+  //   // "cursor_position_button": false,
+  //   "experimental.show": false
+  // },
+  "toolbar": {
+    "selections_menu": false,
+    "agent_review": false,
+    "breadcrumbs": false,
+    "code_actions": false,
+    "quick_actions": false
+  },
+  "scrollbar": {
+    "show": "never"
+  },
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font Mono",
+    "shell": "system"
+  },
+  "agent": {
+    "inline_assistant_model": {
+      "provider": "google",
+      "model": "gemini-1.5-flash"
+    },
+    "default_model": {
+      "provider": "google",
+      "model": "gemini-2.0-flash-lite-preview"
+    }
+  },
+  "icon_theme": "Material Icon Theme",
+  "ui_font_size": 16,
+  "buffer_font_size": 16.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark Pro"
+  }
+
+  // "experimental.theme_overrides": {
+  //   "background.appearance": "blurred",
+  //   "background": "#23272ECC",
+
+  //   // Editor principal (área de código)
+  //   "editor.background": "#23272ECC",
+
+  //   // Gutter (números de linha, marcadores, etc.)
+  //   // "editor.gutter.background": "#23272ECC",
+
+  //   // Painéis (explorer, terminal, etc.)
+  //   // "panel.background": "#23272ECC",
+
+  //   "tab_bar.background": "#23272ECC",
+
+  //   // Abas individuais (arquivos)
+  //   // "tab.active_background": "#23272ECC",
+  //   // "toolbar.background": "#23272ECC",
+
+  //   // "terminal.background": "#23272ECC",
+
+  //   // Status bar inferior
+  //   "status_bar.background": "#23272EE6"
+  //   // "title_bar.background": "#23272EE6"
+  // }
+}

@@ -1,0 +1,14 @@
+/* ====== TAB BAR ====== */
+
+tabbar {
+  background-color: #1e1e2e;  
+}
+
+tab {
+  color: #cdd6f4;
+  padding: 0px 2px;
+  border-radius: 4px;
+  margin: 2px;
+}
+
+
