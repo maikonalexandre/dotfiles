@@ -1,0 +1,18 @@
+#!/bin/bash
+set -e  # Para parar se algum comando falhar
+
+echo "Instalando pacotes necessesários"
+
+sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go
+
+echo "Instalando zed"
+curl -f https://zed.dev/install.sh | sh
+
+echo "Instalando Yay"
+sudo pacman -S --needed --noconfirm git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+
+echo "Instalando Brave"
+yay -Sy brave-bin
+
+echo "Definindo fish como terminal padrão"
+chsh -s /usr/bin/fish
