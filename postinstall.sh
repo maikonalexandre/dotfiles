@@ -3,7 +3,7 @@ set -e  # Para parar se algum comando falhar
 
 echo "Instalando pacotes necessesários"
 
-sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go
+sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go blueman
 
 echo "Instalando zed"
 curl -f https://zed.dev/install.sh | sh
