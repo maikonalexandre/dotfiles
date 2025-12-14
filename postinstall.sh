@@ -1,6 +1,8 @@
 #!/bin/bash
 set -e  # Para parar se algum comando falhar
 
+# qt5-graphicaleffects qt5-base qt5-declarative qt5-quickcontrols qt5-base qt5-declarative qt5-quickcontrols2
+
 echo "Instalando pacotes necessesários"
 
 sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go blueman
