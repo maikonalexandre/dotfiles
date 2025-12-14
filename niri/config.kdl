@@ -1,5 +1,8 @@
 prefer-no-csd
 
+spawn-sh-at-startup "swaybg -i ~/Imagens/wallpapers/sunset-bridge-scenery-digital-art-4k-wallpaper-uhdpaper.com-11@5@g.jpg -m fill"
+spawn-at-startup "waybar"
+
 input {
     keyboard {
         // repeat-rate 35
@@ -133,10 +136,6 @@ layout {
         color "#0007"
     }
 }
-
-
-spawn-sh-at-startup "swaybg -i ~/Imagens/wallpapers/anime-night-sky-illustration.jpg -m fill"
-spawn-at-startup "waybar"
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
