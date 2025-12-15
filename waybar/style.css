@@ -89,6 +89,7 @@
 #backlight,
 #network,
 #custom-lock,
+#custom-swaync,
 #battery {
     background-color: #1a1b26;
     padding: 0.3rem 0.7rem;
