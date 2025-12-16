@@ -1,6 +1,8 @@
 /* --- Global Styles --- */
 * {
-    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+    font-family:
+        "JetBrainsMono Nerd Font Propo", "JetBrainsMono Nerd Font",
+        "FiraCode Nerd Font", monospace;
     font-size: 13px;
     min-height: 0;
     padding-right: 0px;
@@ -90,6 +92,7 @@
 #network,
 #custom-lock,
 #custom-swaync,
+#custom-shutdown,
 #battery {
     background-color: #1a1b26;
     padding: 0.3rem 0.7rem;
@@ -118,10 +121,11 @@
     border-bottom-left-radius: 6px;
 }
 
-#battery {
+#custom-shutdown {
     border-top-right-radius: 6px;
     border-bottom-right-radius: 6px;
     margin-right: 7px;
+    color: red;
 }
 
 #custom-uptime {

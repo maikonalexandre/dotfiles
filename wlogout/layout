@@ -1,0 +1,17 @@
+{
+    "label" : "lock",
+    "action" : "swaylock",
+    "text" : "󰌾",
+}
+
+{
+    "label": "reboot reboot",
+    "action": "systemctl reboot",
+    "text": ""
+}
+
+{
+    "label": "poweroff",
+    "action": "systemctl poweroff",
+    "text": "⏻"
+}

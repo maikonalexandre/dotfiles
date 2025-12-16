@@ -90,7 +90,7 @@ window-rule {
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
-    Mod+T hotkey-overlay-title="Open a Terminal: ghossty" { spawn "ghostty"; }
+    Mod+T hotkey-overlay-title="Open a Terminal: ghossty" { spawn "kitty"; }
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+E hotkey-overlay-title="Run files explorer: nautilus" {spawn "nautilus";}
     Mod+B hotkey-overlay-title="Open a browser: brave" {spawn "firefox";}

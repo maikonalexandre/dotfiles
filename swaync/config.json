@@ -78,12 +78,20 @@
           "update-command": "bash -c '[[ $SWAYNC_TOGGLE_STATE == true ]] && $HOME/.config/swaync/scripts/update_mic.sh'"
         },
         {
-          "label": "",
-          "command": "hyprctl dispatch exec nwg-look ; swaync-client -cp"
+          "label": "󰌾",
+          "command": "swaylock"
         },
         {
-          "label": "",
-          "command": "swaync-client -cp ; bash -c $HOME/.config/rofi/bin/logout"
+          "label": "󰌾",
+          "command": "swaylock"
+        },
+        {
+          "label": "",
+          "command": "swaylock"
+        },
+        {
+          "label": "⏻",
+          "command": "wlogout"
         }
       ]
     }
