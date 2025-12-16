@@ -2,9 +2,9 @@
 
 if ! powerprofilesctl get | grep -q "balanced";
 then
-    notify-send "Setting quiet mode..." powerprofilesctl -i battery-profile-powersave -a powerprofilesctl
+    notify-send "Ativando economia de bateria..." powerprofilesctl -i battery-profile-powersave -a powerprofilesctl
     powerprofilesctl set power-saver
 else
-    notify-send "Setting balanced mode..." powerprofilesctl -i battery-profile-balanced -a powerprofilesctl
+    notify-send "Desativando economia de bateria..." powerprofilesctl -i battery-profile-balanced -a powerprofilesctl
     powerprofilesctl set balanced
 fi

@@ -16,8 +16,8 @@
     "network",
     "pulseaudio",
     "backlight",
-    "custom/swaync",
     "battery",
+    "custom/swaync",
     "custom/shutdown"
   ],
 

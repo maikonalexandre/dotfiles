@@ -3,9 +3,9 @@
    ========================= */
 :root {
     /*1a1b26* #08080b*/
-    --background: #08080b;
-    --background-alt: rgba(14, 14, 20, 0.5);
-    --text: #acb0d0;
+    --background: rgba(14, 14, 20, 0.95);
+    --background-alt: #0e0e14;
+    --text: #c6d0f5;
     --text-alt: #787c99;
     --selected: rgba(120, 124, 153, 0.4); /* alpha(text-alt, 0.4) */
     --hover: rgba(120, 124, 153, 0.16); /* alpha(selected, 0.4) */
@@ -30,7 +30,7 @@
 .notification {
     padding: 0 5px;
     border-radius: 10px;
-    border: 1px solid #7e9cd8ff;
+    border: 1px solid #99d1dbff;
     color: var(--text);
 }
 
@@ -127,7 +127,7 @@
    ========================= */
 .control-center {
     background: var(--background);
-    border: 2px solid #7e9cd8ff;
+    border: 2px solid #99d1dbff;
     border-radius: 10px;
     margin: 5px;
     padding: 12px;
@@ -309,7 +309,7 @@
 }
 
 .widget-buttons-grid button {
-    padding: 10px;
+    padding: 10px 29px;
     margin: 3px;
     border-radius: 6px;
 }
@@ -320,11 +320,15 @@
 }
 
 .widget-buttons-grid button:hover {
-    background: var(--background);
+    background: var(--text-alt);
+}
+
+.widget-buttons-grid button:hover > label {
+    color: var(--background-alt);
 }
 
 .widget-buttons-grid button:checked {
-    background-color: var(--text);
+    background-color: var(--text-alt);
 }
 
 .widget-buttons-grid button:checked > label {

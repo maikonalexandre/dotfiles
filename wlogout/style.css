@@ -1,16 +1,16 @@
 window {
     font-family: "JetBrains Mono Nerd Font";
-    background-color: rgba(30, 30, 46, 0.45);
+    background-color: rgba(8, 8, 11, 0.45);
 }
 
 button {
     border: 2px solid transparent;
     box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
     background-size: 0%;
-    background-color: #1a1b26;
+    background-color: #08080b;
 
     text-shadow: none;
-    color: #babbf1;
+    color: #c6d0f5;
 
     margin: 275px 0 250px 0;
 
@@ -33,5 +33,5 @@ button:nth-child(3) {
 }
 
 button:hover {
-    border: 2px solid #7e9cd8;
+    border: 2px solid #99d1db;
 }

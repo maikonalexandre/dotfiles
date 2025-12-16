@@ -82,16 +82,12 @@
           "command": "swaylock"
         },
         {
-          "label": "󰌾",
-          "command": "swaylock"
-        },
-        {
           "label": "",
-          "command": "swaylock"
+          "command": "systemctl reboot"
         },
         {
           "label": "⏻",
-          "command": "wlogout"
+          "command": "systemctl poweroff"
         }
       ]
     }

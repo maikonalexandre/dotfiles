@@ -2,6 +2,8 @@ prefer-no-csd
 
 spawn-sh-at-startup "swaybg -i ~/Imagens/wallpapers/sunset-bridge-scenery-digital-art-4k-wallpaper-uhdpaper.com-11@5@g.jpg -m fill"
 spawn-at-startup "waybar"
+spawn-at-startup "swaync"
+
 
 input {
     keyboard {
@@ -58,7 +60,7 @@ layout {
 
     focus-ring {
         width 2
-        active-color "#7fc8ff"
+        active-color "#99D1DB"
     }
 }
 
@@ -94,7 +96,7 @@ binds {
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+E hotkey-overlay-title="Run files explorer: nautilus" {spawn "nautilus";}
     Mod+B hotkey-overlay-title="Open a browser: brave" {spawn "firefox";}
-    Mod+S hotkey-overlay-title="Open a rofi window" { spawn "rofi" "-show"; }
+    // Mod+S hotkey-overlay-title="Open a rofi window" { spawn "rofi" "-show"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.

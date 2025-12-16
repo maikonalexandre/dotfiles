@@ -5,7 +5,7 @@ set -e  # Para parar se algum comando falhar
 
 echo "Instalando pacotes necessesários"
 
-sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go blueman libnotify swaync power-profiles-daemon pavucontrol
+sudo pacman -S --needed --noconfirm git curl fish starship zoxide bat fzf neovim kitty ghostty brightnessctl go blueman libnotify swaync power-profiles-daemon pavucontrol wlogout
 
 # sudo systemctl enable --now power-profiles-daemon
 

@@ -20,7 +20,7 @@
 
 /* --- Left Modules (Individual, Fully Rounded Blocks - With Horizontal Spacing & Simple Hover) --- */
 #workspaces {
-    background-color: #1a1b26;
+    background-color: #08080b;
     padding: 0.3rem 0.7rem;
     margin: 5px 8px; /* 5px top/bottom margin, 0px left/right (base for individual control) */
     border-radius: 6px; /* These modules are always rounded */
@@ -68,7 +68,7 @@
 
 /* --- Center Module (Individual, Fully Rounded Block - With Simple Hover) --- */
 #clock {
-    background-color: #1a1b26;
+    background-color: #08080b;
     padding: 0.3rem 0.7rem;
     margin: 5px 0px;
     border-radius: 6px; /* This module is always rounded */
@@ -94,7 +94,7 @@
 #custom-swaync,
 #custom-shutdown,
 #battery {
-    background-color: #1a1b26;
+    background-color: #08080b;
     padding: 0.3rem 0.7rem;
     margin: 5px 0px;
     border-radius: 0;
@@ -177,7 +177,7 @@
 
 /* --- Tooltip Styles --- */
 tooltip {
-    background-color: #1a1b26;
+    background-color: #08080b;
     color: #dddddd;
     padding: 5px 12px;
     margin: 5px 0px;
